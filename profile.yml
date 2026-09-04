@@ -1,0 +1,13 @@
+cobalt_taxi:
+  outputs:
+    dev:
+      account: UMRNOYR-OU58563
+      database: COBALT_TAXI
+      password: Johnson1234567
+      role: ACCOUNTADMIN
+      schema: RAW
+      threads: 4
+      type: snowflake
+      user: JOHNSON
+      warehouse: COMPUTE_WH
+  target: dev

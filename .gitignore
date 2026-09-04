@@ -1,0 +1,34 @@
+# dbt
+target/
+dbt_packages/
+dbt_modules/
+logs/
+.user.yml
+
+# Environment / secrets
+.env
+*.env
+profiles.yml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Data / exports
+*.csv
+*.xlsx
+!seeds/**/*.csv.venv-py39-backup/
+.venv-py39-backup/
+.venv-py39-backup/
+.venv*/
