@@ -20,5 +20,5 @@ clean_payment as (
 )
 
 
-select count(*)
+select *
 from clean_payment

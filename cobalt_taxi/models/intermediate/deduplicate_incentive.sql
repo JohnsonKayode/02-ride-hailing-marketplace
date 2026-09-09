@@ -16,4 +16,4 @@ test as (
 
 
 
-select * from duplicate_removed
+select * from test
