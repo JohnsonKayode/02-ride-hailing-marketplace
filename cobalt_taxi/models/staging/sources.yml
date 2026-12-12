@@ -9,8 +9,7 @@ version: 2
 
 sources:
   - name: raw
-    database: COBALT_TAXI   # override per your sandbox
-    schema: RAW
+    schema: raw
     description: "Raw operational feeds from the ride-hailing marketplace, as emitted by the source systems. Dirty on purpose."
     tables:
       - name: raw_riders

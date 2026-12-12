@@ -394,7 +394,7 @@ def generate_incentives(rng, trips, drivers):
 
 
 # --------------------------------------------------------------------------- #
-# Snowflake load                                                              #
+# Database load                                                               #
 # --------------------------------------------------------------------------- #
 
 DDL = {
@@ -541,6 +541,7 @@ def main():
     ap.add_argument("--trips", type=int, default=80_000, help="number of trips to generate")
     ap.add_argument("--seed", type=int, default=42, help="random seed for reproducibility")
     ap.add_argument("--dry-run", action="store_true", help="generate + print summary, do not load")
+    ap.add_argument("--duckdb-path", help="load raw tables into a local DuckDB file")
     args = ap.parse_args()
 
     rng = np.random.default_rng(args.seed)
@@ -555,6 +556,8 @@ def main():
     if args.dry_run:
         print("\n--dry-run set: skipping Snowflake load.")
         return
+
+
 
     print("\nLoading to Snowflake ...")
     conn = get_connection()
